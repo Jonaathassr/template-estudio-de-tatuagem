@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192" role="img" aria-label="Red Line Tattoo">
+  <rect width="192" height="192" rx="40" fill="#181818"/>
+  <path d="M53 139V53h30.5c20.9 0 34.4 10.4 34.4 28.7 0 13.6-7.9 22.8-20.3 26.6l22.6 30.7H97.3l-19.2-26.8H71.1V139H53Zm18.1-69.5v26.4h10.1c11.4 0 17.8-4.5 17.8-13.8 0-8.6-6.4-12.6-17.8-12.6H71.1Z" fill="#7a1f34"/>
+  <path d="M142 47.5 62.2 147.3" stroke="#7a1f34" stroke-width="10" stroke-linecap="round" opacity=".95"/>
+</svg>
